@@ -432,13 +432,13 @@
     },
     {
       id: 'yellow-manual-hydraulic-hand-pallet-truck',
-      name: 'Yellow Manual Hydraulic Hand Pallet Truck',
+      name: 'Manual Hydraulic Hand Pallet Truck',
       category: 'mhe',
       categoryLabel: 'Material Handling Equipment',
       tag: 'Original Product',
       image: 'assets/images/products/yellow-manual-hydraulic-hand-pallet-truck.jpg',
-      shortDesc: 'High-visibility yellow manual hydraulic pallet jack featuring twin forks, a compact hydraulic pump unit, ergonomic black loop steering handle with release lever, and red steer and fork rollers.',
-      overview: 'Built for everyday horizontal pallet movement across loading docks, warehouse aisles, and production floors, this yellow manual hydraulic hand pallet truck combines twin tapered forks with a responsive hydraulic pump column, ergonomic black loop handle, and red steer and load wheels.',
+      shortDesc: 'Manual hydraulic pallet jack featuring twin forks, a compact hydraulic pump unit, ergonomic loop steering handle with release lever, and smooth-rolling steer and fork rollers.',
+      overview: 'Built for everyday horizontal pallet movement across loading docks, warehouse aisles, and production floors, this manual hydraulic hand pallet truck combines twin tapered forks with a responsive hydraulic pump column, ergonomic loop handle, and durable steer and load wheels.',
       applications: [
         'Loading dock receiving, staging, and short-haul pallet transfers',
         'Warehouse aisle pallet movement and order staging',
@@ -446,21 +446,21 @@
         'Retail backroom and commercial stockroom pallet positioning'
       ],
       benefits: [
-        'Ergonomic black loop handle with built-in release trigger simplifies lifting and lowering',
+        'Ergonomic loop handle with built-in release trigger simplifies lifting and lowering',
         'Compact hydraulic pump assembly supports smooth manual elevation',
         'Dual front steer wheels and fork tip rollers enable agile turning in tight aisles',
-        'High-visibility yellow fork chassis enhances workplace awareness'
+        'High-visibility fork chassis enhances workplace awareness'
       ]
     },
     {
       id: 'orange-manual-hydraulic-pallet-stacker',
-      name: 'Orange Manual Hydraulic Pallet Stacker with Safety Mesh Guard',
+      name: 'Manual Hydraulic Pallet Stacker with Safety Mesh Guard',
       category: 'mhe',
       categoryLabel: 'Material Handling Equipment',
       tag: 'Original Product',
       image: 'assets/images/products/orange-manual-hydraulic-pallet-stacker.jpg',
-      shortDesc: 'High-visibility orange manual hydraulic pallet stacker featuring twin lifting forks, dual mast chains, an upper wire-mesh safety guard, dual mast push handles, and a wheel lock brake.',
-      overview: 'Engineered for vertical pallet lifting, racking placement, and truck loading without powered infrastructure, this orange manual hydraulic pallet stacker pairs a central hydraulic lift cylinder and dual chains with a protective mast mesh screen, twin mast push handles, and brake-equipped steer wheels.',
+      shortDesc: 'Manual hydraulic pallet stacker featuring twin lifting forks, dual mast chains, an upper wire-mesh safety guard, dual mast push handles, and a wheel lock brake.',
+      overview: 'Engineered for vertical pallet lifting, racking placement, and truck loading without powered infrastructure, this manual hydraulic pallet stacker pairs a central hydraulic lift cylinder and dual chains with a protective mast mesh screen, twin mast push handles, and brake-equipped steer wheels.',
       applications: [
         'Pallet stacking and retrieval in mid-height warehouse shelving bays',
         'Loading and unloading pallets at commercial docks and delivery vehicles',
@@ -476,35 +476,35 @@
     },
     {
       id: 'blue-yellow-manual-hydraulic-stacker-series',
-      name: 'Blue & Yellow Manual Hydraulic Stacker Series',
+      name: 'Fork-Over Manual Hydraulic Stacker Series',
       category: 'mhe',
       categoryLabel: 'Material Handling Equipment',
       tag: 'Original Product',
       image: 'assets/images/products/blue-yellow-manual-hydraulic-stacker-series.png',
-      shortDesc: 'Compact fork-over manual hydraulic pallet stackers available in blue and yellow mast finishes, equipped with dual push handles, hand-and-foot hydraulic lift controls, and upper mast mesh guards.',
-      overview: 'Available in high-visibility blue and yellow upright finishes, this compact fork-over manual hydraulic stacker series combines aligned forks and base legs with a central hydraulic lift cylinder, hand lever and foot pedal pumping controls, dual mast push handles, and a protective wire-mesh mast screen.',
+      shortDesc: 'Compact fork-over manual hydraulic pallet stackers equipped with dual push handles, hand-and-foot hydraulic lift controls, and upper mast mesh guards.',
+      overview: 'Available in high-visibility upright finishes, this compact fork-over manual hydraulic stacker series combines aligned forks and base legs with a central hydraulic lift cylinder, hand lever and foot pedal pumping controls, dual mast push handles, and a protective wire-mesh mast screen.',
       applications: [
         'Open-bottom pallet lifting and mid-tier racking replenishment',
         'Truck tail-lift and loading bay pallet transfer operations',
         'Compact manufacturing shop-floor and storeroom material elevation',
-        'Color-coded facility zone deployment in blue or yellow fleets'
+        'Multi-zone warehouse and dock material handling fleets'
       ],
       benefits: [
         'Fork-over chassis design keeps the footprint compact for narrow warehouse aisles',
         'Hand lever and foot pump controls offer flexible manual hydraulic elevation',
         'Upper wire-mesh guard protects operators while maintaining clear forward sightlines',
-        'Dual tubular mast push handles and white steer wheels aid smooth positioning'
+        'Dual tubular mast push handles and steer wheels aid smooth positioning'
       ]
     },
     {
       id: 'galvanized-orange-selective-pallet-racking-system',
-      name: 'Galvanized & Orange Selective Pallet Racking System with Aisle Guards',
+      name: 'Selective Pallet Racking System with Aisle Guards',
       category: 'storage-racking',
       categoryLabel: 'Warehouse Storage Systems',
       tag: 'Original Product',
       image: 'assets/images/products/galvanized-orange-selective-pallet-racking-system.jpg',
-      shortDesc: 'Multi-aisle selective warehouse pallet racking featuring silver-braced upright frames, high-visibility orange load beams, and floor-anchored end-of-aisle guard barriers with yellow corner protectors.',
-      overview: 'Engineered for high-capacity distribution hubs and industrial storage facilities, this selective pallet racking installation pairs silver cross-braced upright frames with bright orange multi-level load beams and heavy-duty end-of-aisle guard rails topped with yellow corner protectors.',
+      shortDesc: 'Multi-aisle selective warehouse pallet racking featuring braced upright frames, heavy-duty horizontal load beams, and floor-anchored end-of-aisle guard barriers with corner protectors.',
+      overview: 'Engineered for high-capacity distribution hubs and industrial storage facilities, this selective pallet racking installation pairs cross-braced upright frames with heavy-duty multi-level load beams and end-of-aisle guard rails topped with corner protectors.',
       applications: [
         'Multi-aisle 3PL distribution centers and regional fulfillment hubs',
         'High-bay palletized finished goods and raw material warehousing',
@@ -513,20 +513,20 @@
       ],
       benefits: [
         'Selective bay layout provides direct access to every stored pallet position',
-        'High-visibility orange beams and yellow corner guards enhance aisle safety',
+        'High-visibility load beams and corner guards enhance aisle safety',
         'End-of-aisle floor barrier rails help shield upright frames from turning traffic',
         'Adjustable multi-tier beam slots adapt easily to varying pallet load heights'
       ]
     },
     {
       id: 'blue-orange-drive-in-pallet-racking-system',
-      name: 'Blue & Orange Drive-In High-Density Pallet Racking System',
+      name: 'Drive-In High-Density Pallet Racking System',
       category: 'storage-racking',
       categoryLabel: 'Warehouse Storage Systems',
       tag: 'Original Product',
       image: 'assets/images/products/blue-orange-drive-in-pallet-racking-system.jpg',
-      shortDesc: 'Deep-lane drive-in pallet racking system built with dark blue braced upright frames, bright orange internal pallet support rails, overhead tie braces, and orange end-of-aisle floor barrier guards.',
-      overview: 'Engineered to maximize warehouse cube density for high-volume homogeneous SKUs, this drive-in pallet racking system pairs tall dark blue braced upright towers with deep front-to-back orange pallet support rails, overhead bay bracing, and floor-anchored orange tubular upright guards.',
+      shortDesc: 'Deep-lane drive-in pallet racking system built with braced upright frames, internal pallet support rails, overhead tie braces, and end-of-aisle floor barrier guards.',
+      overview: 'Engineered to maximize warehouse cube density for high-volume homogeneous SKUs, this drive-in pallet racking system pairs tall braced upright towers with deep front-to-back pallet support rails, overhead bay bracing, and floor-anchored tubular upright guards.',
       applications: [
         'High-volume cold storage and temperature-controlled warehouses',
         'Bulk beverage, FMCG, and homogeneous batch pallet storage',
@@ -535,9 +535,9 @@
       ],
       benefits: [
         'Deep-lane drive-in layout reduces dedicated forklift aisles to boost storage density',
-        'Continuous orange side support rails guide multi-level pallet placement',
-        'Tubular orange floor barrier guards protect front uprights at lane entrances',
-        'High-contrast blue uprights and orange rails enhance visibility for operators'
+        'Continuous side support rails guide multi-level pallet placement',
+        'Tubular floor barrier guards protect front uprights at lane entrances',
+        'High-contrast uprights and rails enhance visibility for operators'
       ]
     },
     {
@@ -674,35 +674,35 @@
     },
     {
       id: 'blue-upright-orange-beam-selective-pallet-racking',
-      name: 'Blue Upright & Orange Beam Selective Pallet Racking System',
+      name: 'Cleanroom Selective Pallet Racking System',
       category: 'storage-racking',
       categoryLabel: 'Warehouse Storage Systems',
       tag: 'Original Product',
       image: 'assets/images/products/blue-upright-orange-beam-selective-pallet-racking.jpg',
-      shortDesc: 'Selective industrial pallet racking featuring slotted blue upright frames, orange horizontal load beams, location label markers, and clean floor-anchored bays suited for plastic palletized goods.',
-      overview: 'Installed for organized finished-goods and clean-floor warehouse storage, this selective pallet racking configuration pairs blue slotted upright frames and diagonal bracing with bright orange horizontal beams, bay-level identification labels, and direct accessibility for palletized cartons.',
+      shortDesc: 'Selective industrial pallet racking featuring slotted upright frames, horizontal load beams, location label markers, and clean floor-anchored bays suited for plastic palletized goods.',
+      overview: 'Installed for organized finished-goods and clean-floor warehouse storage, this selective pallet racking configuration pairs slotted upright frames and diagonal bracing with horizontal load beams, bay-level identification labels, and direct accessibility for palletized cartons.',
       applications: [
         'Cleanroom, pharmaceutical, and packaged goods warehouse storage',
-        'Selective palletized carton storage on blue industrial plastic pallets',
+        'Selective palletized carton storage on industrial plastic pallets',
         'Order picking and stock staging along clearly marked warehouse aisles',
         'Multi-bay inventory control with beam-level and upright documentation'
       ],
       benefits: [
-        'Blue slotted uprights allow flexible vertical beam elevation adjustments',
-        'High-visibility orange beams clearly delineate bay levels and rack lanes',
+        'Slotted uprights allow flexible vertical beam elevation adjustments',
+        'High-visibility horizontal beams clearly delineate bay levels and rack lanes',
         'Direct selective access supports FIFO inventory picking and rapid restocking',
         'Clean painted finish integrates neatly into bright epoxy-floored facilities'
       ]
     },
     {
       id: 'four-tier-blue-orange-longspan-shelving-rack',
-      name: '4-Tier Blue & Orange Longspan Shelving Rack with Decking',
+      name: '4-Tier Longspan Industrial Shelving Rack with Decking',
       category: 'storage-racking',
       categoryLabel: 'Warehouse Storage Systems',
       tag: 'Original Product',
       image: 'assets/images/products/four-tier-blue-orange-longspan-shelving-rack.jpg',
-      shortDesc: 'Free-standing four-tier industrial longspan shelving unit featuring blue braced slotted uprights, orange ribbed horizontal beams, and solid ribbed orange shelf decking panels.',
-      overview: 'Engineered for hand-loaded cartons, picking bins, tools, and packaged stock, this four-tier longspan shelving rack pairs blue slotted braced upright frames with ribbed orange step beams and full-surface ribbed shelf decking panels across all four storage levels.',
+      shortDesc: 'Free-standing four-tier industrial longspan shelving unit featuring braced slotted uprights, ribbed horizontal beams, and solid ribbed shelf decking panels.',
+      overview: 'Engineered for hand-loaded cartons, picking bins, tools, and packaged stock, this four-tier longspan shelving rack pairs slotted braced upright frames with ribbed step beams and full-surface ribbed shelf decking panels across all four storage levels.',
       applications: [
         'Manual order picking of cartons, crates, and modular storage bins',
         'Automotive spare parts, maintenance stores, and workshop tool storage',
@@ -711,7 +711,7 @@
       ],
       benefits: [
         'Solid ribbed shelf decking panels support both small bins and oversized cartons directly',
-        'Slotted blue upright posts enable easy shelf-height adjustments',
+        'Slotted upright posts enable easy shelf-height adjustments',
         'Braced end frames with floor footplates provide steady upright support',
         'Open front-and-back access streamlines rapid picking and stock replenishment'
       ]
@@ -783,28 +783,6 @@
       ]
     },
     {
-      id: 'hdpe-rackable-pallet',
-      name: 'Heavy-Duty Rackable Plastic Pallet',
-      category: 'pallets',
-      categoryLabel: 'Industrial Plastic Pallets',
-      tag: 'Sample Catalog Profile',
-      image: 'assets/images/plastic-pallet.webp',
-      shortDesc: 'Reinforced industrial plastic pallet designed for high-bay selective racking and automated material handling workflows.',
-      overview: 'Engineered for demanding warehouse environments, this heavy-duty plastic pallet profile supports unit-load stability across racking bays, conveyor lines, and forklift handling.',
-      applications: [
-        'Selective pallet racking and high-bay warehousing',
-        'Pharmaceutical and food-grade cleanroom staging',
-        'Closed-loop manufacturing and inter-plant distribution',
-        'Export-oriented unitized cargo dispatch'
-      ],
-      benefits: [
-        'Moisture-resistant, washable HDPE construction with zero splintering',
-        '4-way forklift and pallet truck entry for faster bay turnaround',
-        'Consistent tare weight for automated inventory workflows',
-        'Available in customizable color coding by facility zone (upon request)'
-      ]
-    },
-    {
       id: 'nestable-export-pallet',
       name: 'Nestable Distribution Plastic Pallet',
       category: 'pallets',
@@ -824,28 +802,6 @@
         'Smooth deck surface protects cartons and shrink-wrapped loads',
         'Lightweight handling reduces manual operator strain',
         'Resistant to common industrial oils, acids, and humidity'
-      ]
-    },
-    {
-      id: 'stackable-industrial-crates',
-      name: 'Stackable Industrial Plastic Crates',
-      category: 'crates-bins',
-      categoryLabel: 'Plastic Crates & Bins',
-      tag: 'Sample Catalog Profile',
-      image: 'assets/images/plastic-crates.webp',
-      shortDesc: 'Modular injection-molded crates engineered for secure stacking, part kitting, and multi-sector component transit.',
-      overview: 'Versatile returnable plastic crates tailored for organized component transport, work-in-progress buffers, and clean inventory replenishment across factories and hubs.',
-      applications: [
-        'Automotive sub-assembly and line-side component feeding',
-        'Food, dairy, and agricultural produce collection',
-        'Retail backroom sorting and store delivery loops',
-        'Pharmaceutical secondary packaging transport'
-      ],
-      benefits: [
-        'Interlocking stacking rims prevent shifting during transit',
-        'Ergonomic hand-grips and label-holder pockets for traceability',
-        'Available in ventilated or closed-wall configurations',
-        'Long service life compared to single-use corrugated cartons'
       ]
     },
     {
@@ -956,28 +912,6 @@
         'Integrates seamlessly with plastic bins, crates, and picking carts',
         'Powder-coated steel finish for clean indoor appearance',
         'Reconfigurable bay layouts as order profiles change'
-      ]
-    },
-    {
-      id: 'electric-pallet-truck',
-      name: 'Electric Pallet Truck (Battery Operated)',
-      category: 'electric-trucks',
-      categoryLabel: 'Electric Pallet Trucks',
-      tag: 'Sample Catalog Profile',
-      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=900&q=80',
-      shortDesc: 'Walk-behind and ride-on electric pallet trucks built for effortless long-aisle pallet transport and dock throughput.',
-      overview: 'Designed to boost operator productivity over longer warehouse travel distances while eliminating manual pumping and push-pull fatigue.',
-      applications: [
-        'High-volume loading dock cross-docking',
-        'Long-aisle distribution center replenishment',
-        'Food, beverage, and retail warehouse staging',
-        'Multi-shift manufacturing internal logistics'
-      ],
-      benefits: [
-        'Electric drive and lift cut manual exertion and speed up cycles',
-        'Regenerative braking and emergency reverse safety switch',
-        'Compact chassis navigates dock levelers and narrow staging lanes',
-        'Consistent performance across full warehouse shifts'
       ]
     },
     {
@@ -1580,7 +1514,6 @@
                 <option value="Mobile Kitting & Component Trolleys">Mobile Kitting &amp; Component Trolleys</option>
                 <option value="Manual Hydraulic Pallet Trucks & Stackers">Manual Hydraulic Pallet Trucks &amp; Stackers</option>
                 <option value="Forklift Equipment">Forklift Equipment</option>
-                <option value="Electric Pallet Trucks">Electric Pallet Trucks</option>
                 <option value="Industrial Racking & Warehouse Storage Systems">Industrial Racking &amp; Warehouse Storage Systems</option>
                 <option value="Modular Office Workstations & Partitions">Modular Office Workstations &amp; Partitions</option>
                 <option value="Warehouse Accessories">Warehouse Accessories</option>

@@ -84,7 +84,6 @@
             <a href="products.html?category=mhe" class="dropdown-link">Material Handling Equipment</a>
             <a href="products.html?category=forklifts" class="dropdown-link">Forklift Equipment</a>
             <a href="products.html?category=storage-racking" class="dropdown-link">Storage &amp; Racking Systems</a>
-            <a href="products.html?category=electric-trucks" class="dropdown-link">Electric Pallet Trucks</a>
             <a href="products.html?category=accessories" class="dropdown-link">Warehouse Accessories</a>
           </div>
         </div>
@@ -158,7 +157,6 @@
           <a href="products.html?category=mhe">Material Handling Equipment</a>
           <a href="products.html?category=forklifts">Forklift Equipment</a>
           <a href="products.html?category=storage-racking">Storage &amp; Racking Systems</a>
-          <a href="products.html?category=electric-trucks">Electric Pallet Trucks</a>
           <a href="products.html?category=accessories">Warehouse Accessories</a>
         </div>
         <a href="industries.html" class="mobile-nav-link">Industries</a>
@@ -176,8 +174,9 @@
       <div class="hero-slides">
         <!-- Slide 1 -->
         <div class="hero-slide active">
-          <img src="https://images.unsplash.com/photo-1645736315000-6f788915923b?auto=format&fit=crop&w=1600&q=85"
-            alt="Forklift operating inside modern high-bay industrial warehouse" class="hero-bg" />
+          <img src="assets/images/hero-industrial-crates.jpg"
+            alt="Stacked industrial plastic crates in blue, red, and orange inside a modern warehouse" class="hero-bg"
+            fetchpriority="high" decoding="async" />
           <div class="hero-overlay"></div>
           <div class="container">
             <div class="hero-content">
@@ -195,8 +194,9 @@
 
         <!-- Slide 2 -->
         <div class="hero-slide">
-          <img src="https://images.unsplash.com/photo-1709804945989-c8be542e04db?auto=format&fit=crop&w=1600&q=85"
-            alt="High-density industrial pallet racking and warehouse storage aisles" class="hero-bg" />
+          <img src="assets/images/products/blue-orange-drive-in-pallet-racking-system.jpg"
+            alt="High-density blue and orange industrial pallet racking system inside a clean warehouse" class="hero-bg"
+            loading="lazy" decoding="async" />
           <div class="hero-overlay"></div>
           <div class="container">
             <div class="hero-content">
@@ -214,18 +214,59 @@
 
         <!-- Slide 3 -->
         <div class="hero-slide">
-          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=85"
-            alt="Modern fulfillment distribution hub with modular bins and crates" class="hero-bg" />
+          <img src="assets/images/heavy-duty-pallet.webp"
+            alt="Heavy-duty industrial nestable plastic pallets staged in warehouse storage bay" class="hero-bg"
+            loading="lazy" decoding="async" />
           <div class="hero-overlay"></div>
           <div class="container">
             <div class="hero-content">
               <span class="hero-badge">Unit-Load &amp; Intralogistics</span>
-              <h2 class="hero-title">DURABLE PALLETS, CRATES &amp; ELECTRIC PALLET TRUCKS</h2>
+              <h2 class="hero-title">DURABLE PALLETS, CRATES &amp; MATERIAL HANDLING</h2>
               <p class="hero-desc">Practical, reusable handling equipment engineered to keep manufacturing plants, cold
                 chains, and fulfillment hubs moving seamlessly.</p>
               <div class="hero-actions">
                 <a href="products.html?category=pallets" class="btn btn-gold">View Pallets &amp; Crates</a>
                 <a href="contact.html" class="btn btn-outline-white">Contact Our Team</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="hero-slide">
+          <img src="assets/images/hero-industrial-facility-floor.jpg"
+            alt="Clean industrial manufacturing plant floor with safety floor markings and production bays" class="hero-bg"
+            loading="lazy" decoding="async" />
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-badge">Industrial Facility Readiness</span>
+              <h2 class="hero-title">ORGANIZED PLANT FLOORS &amp; MATERIAL FLOW</h2>
+              <p class="hero-desc">Engineered storage systems, partitioned crates, and safety equipment built for
+                high-efficiency manufacturing plants and modern logistics bays.</p>
+              <div class="hero-actions">
+                <a href="solutions.html" class="btn btn-gold">Explore Solutions</a>
+                <a href="#contact" class="btn btn-outline-white">Get a Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="hero-slide">
+          <img src="assets/images/hero-material-handling.jpg"
+            alt="Yellow manual hydraulic pallet truck, manual hydraulic stacker, and blue wire-mesh platform trolley with blue plastic crates inside a clean industrial warehouse"
+            class="hero-bg" loading="lazy" decoding="async" />
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-badge">Material Handling Equipment</span>
+              <h2 class="hero-title">MOBILE KITTING TROLLEYS &amp; HANDLING FLEETS</h2>
+              <p class="hero-desc">Purpose-built industrial kitting carts, partitioned bins, and hydraulic handling
+                equipment engineered for smooth shop-floor and dock movement.</p>
+              <div class="hero-actions">
+                <a href="products.html?category=mhe" class="btn btn-gold">View Handling Equipment</a>
+                <a href="#contact" class="btn btn-outline-white">Request Quotation</a>
               </div>
             </div>
           </div>
@@ -238,6 +279,8 @@
             <button type="button" class="hero-dot active" aria-label="Slide 1" aria-selected="true"></button>
             <button type="button" class="hero-dot" aria-label="Slide 2" aria-selected="false"></button>
             <button type="button" class="hero-dot" aria-label="Slide 3" aria-selected="false"></button>
+            <button type="button" class="hero-dot" aria-label="Slide 4" aria-selected="false"></button>
+            <button type="button" class="hero-dot" aria-label="Slide 5" aria-selected="false"></button>
           </div>
           <div class="hero-arrows">
             <button type="button" id="heroPrev" class="hero-arrow" aria-label="Previous slide">
@@ -454,23 +497,6 @@
 
           <article class="category-card reveal">
             <div class="card-img-box">
-              <img src="https://images.unsplash.com/photo-1645736315000-6f788915923b?auto=format&fit=crop&w=900&q=80"
-                alt="Electric Pallet Trucks" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Electric Pallet Trucks</h3>
-              <p class="card-desc">Battery-powered pallet trucks built to reduce manual strain and speed up long-aisle
-                warehouse transport.</p>
-              <a href="products.html?category=electric-trucks" class="card-link">Explore More <svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg></a>
-            </div>
-          </article>
-
-          <article class="category-card reveal">
-            <div class="card-img-box">
               <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=80"
                 alt="Warehouse Accessories" loading="lazy" />
             </div>
@@ -505,19 +531,20 @@
           <button type="button" class="filter-btn" data-filter="crates-bins">Crates &amp; Bins</button>
           <button type="button" class="filter-btn" data-filter="mhe">Material Handling</button>
           <button type="button" class="filter-btn" data-filter="storage-racking">Racking &amp; Storage</button>
-          <button type="button" class="filter-btn" data-filter="electric-trucks">Electric Trucks</button>
         </div>
 
         <div class="grid-3">
           <article class="product-card" data-category="mhe">
             <div class="card-img-box">
               <img src="assets/images/products/mobile-multi-compartment-kitting-trolley.jpg"
-                alt="Mobile Multi-Compartment Kitting Trolley" loading="lazy" />
+                alt="Compartment Kitting Trolley" loading="lazy" />
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Mobile Multi-Compartment Kitting Trolley</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Compartment Kitting Trolley</h3>
               <p class="card-desc">Wheeled industrial kitting and storage trolley featuring multi-cell partitioned
                 compartments, a protective front mesh screen, and dual horizontal retention straps.</p>
               <div class="product-actions">
@@ -536,7 +563,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Multi-Cell Partitioned Storage &amp; Dunnage Bin</h3>
               <p class="card-desc">Deep multi-compartment industrial storage and dunnage partition bin with stitched
                 blue grid dividers and a white outer shell for scratch-free part separation.</p>
@@ -556,9 +585,12 @@
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">White Open-Front Multi-Cubby Storage Organizer</h3>
-              <p class="card-desc">Smooth white open-front pigeonhole organizer unit divided into multiple horizontal and
+              <p class="card-desc">Smooth white open-front pigeonhole organizer unit divided into multiple horizontal
+                and
                 vertical cubby slots for structured industrial part storage.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=white-open-front-multi-cubby-storage-organizer"
@@ -576,7 +608,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Multi-Slot Partitioned Divider Tray</h3>
               <p class="card-desc">Bright blue interlocking multi-slot divider tray with uniform compartments and
                 curved picking cutouts for organized, damage-free component handling.</p>
@@ -592,12 +626,14 @@
           <article class="product-card" data-category="storage-racking">
             <div class="card-img-box">
               <img src="assets/images/products/six-tier-black-slotted-angle-storage-rack.jpg"
-                alt="6-Tier Black Slotted-Angle Storage Rack" loading="lazy" />
+                alt="Tier Black Slotted-Angle Storage Rack" loading="lazy" />
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">6-Tier Black Slotted-Angle Storage Rack</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Tier Black Slotted-Angle Storage Rack</h3>
               <p class="card-desc">Free-standing six-shelf slotted-angle industrial storage rack in a sleek black finish
                 with perforated upright posts for organized warehouse and store-room shelving.</p>
               <div class="product-actions">
@@ -616,7 +652,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Wire-Mesh Multi-Tier Mobile Rack Trolley</h3>
               <p class="card-desc">Mobile blue industrial rack trolley with wire-mesh side enclosures, multi-tier
                 support arms, front chain-secured retaining bars, push handle, and caster wheels.</p>
@@ -636,9 +674,12 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Mobile Automotive Bumper Carrier Trolley</h3>
-              <p class="card-desc">Open-frame wheeled industrial carrier trolley with horizontal support rails designed to
+              <p class="card-desc">Open-frame wheeled industrial carrier trolley with horizontal support rails designed
+                to
                 suspend and separate painted automotive bumpers and panels during shop-floor movement.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=mobile-automotive-bumper-carrier-trolley"
@@ -656,7 +697,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Industrial Box &amp; Mesh Cage Trolley Series</h3>
               <p class="card-desc">Versatile blue wheeled box and wire-mesh cage trolleys in solid-wall, open-top
                 mesh, and lidded mesh builds with drop-side access gates and push handles.</p>
@@ -676,7 +719,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Open-Front Mobile Pigeonhole Kitting Trolley</h3>
               <p class="card-desc">Mobile open-front industrial kitting trolley featuring a blue multi-tier pigeonhole
                 cubby grid inside a rigid frame with a side push handle and brake-equipped casters.</p>
@@ -692,12 +737,14 @@
           <article class="product-card" data-category="mhe">
             <div class="card-img-box">
               <img src="assets/images/products/high-density-60-slot-mobile-sortation-trolley.jpg"
-                alt="High-Density 60-Slot Mobile Sortation Trolley" loading="lazy" />
+                alt="High-Density Slot Mobile Sortation Trolley" loading="lazy" />
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">High-Density 60-Slot Mobile Sortation Trolley</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">High-Density Slot Mobile Sortation Trolley</h3>
               <p class="card-desc">Wide-format high-density mobile sortation and kitting trolley featuring a 60-slot
                 dark blue grid matrix inside a clean white outer frame with caster wheels.</p>
               <div class="product-actions">
@@ -716,7 +763,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Green-Framed Multi-Cell Kitting Trolley with Roll-Up Cover</h3>
               <p class="card-desc">Green-framed mobile multi-cell kitting trolley housing a light-blue compartment grid
                 with a roll-up black front cover, side push handle, and caster wheels.</p>
@@ -736,7 +785,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Double-Handle Blue Wire-Mesh Platform Trolley</h3>
               <p class="card-desc">Four-wheel blue wire-mesh platform trolley featuring dual-end tubular push handles, a
                 flat load deck, removable side gate, and heavy-duty black caster wheels.</p>
@@ -756,7 +807,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue &amp; Grey 20-Cell Partitioned Dunnage Tray</h3>
               <p class="card-desc">Low-profile blue outer-walled dunnage tray equipped with riveted perimeter fasteners
                 and a 20-cell grey-trimmed protective divider grid for sensitive part handling.</p>
@@ -772,12 +825,14 @@
           <article class="product-card" data-category="crates-bins">
             <div class="card-img-box">
               <img src="assets/images/products/grey-industrial-crate-blue-30-cell-partition-insert.jpg"
-                alt="Grey Industrial Crate with Blue 30-Cell Partition Insert" loading="lazy" />
+                alt="Grey Industrial Crate with Blue Cell Partition Insert" loading="lazy" />
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Grey Industrial Crate with Blue 30-Cell Partition Insert</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Grey Industrial Crate with Blue Cell Partition Insert</h3>
               <p class="card-desc">Ribbed grey industrial crate equipped with dual front card-holder clips and a 30-cell
                 bright blue interlocking partition grid for organized multi-part transit.</p>
               <div class="product-actions">
@@ -796,7 +851,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Plastic Crate with White Interlocking Partition Grid</h3>
               <p class="card-desc">Blue industrial plastic crate featuring built-in end hand-grips and a fitted white
                 interlocking partition grid with a corner spacer block for structured multi-part kitting.</p>
@@ -816,7 +873,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Low-Profile Blue Crate with Notched White Dividers</h3>
               <p class="card-desc">Shallow ribbed blue stacking crate fitted with a 33-slot white interlocking divider
                 grid featuring notched top cutouts for quick picking of slim or precision parts.</p>
@@ -832,12 +891,14 @@
           <article class="product-card" data-category="crates-bins">
             <div class="card-img-box">
               <img src="assets/images/products/blue-small-parts-crate-56-cell-white-divider-grid.jpg"
-                alt="Blue Small-Parts Crate with 56-Cell White Divider Grid" loading="lazy" />
+                alt="Blue Small-Parts Crate with Cell White Divider Grid" loading="lazy" />
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Blue Small-Parts Crate with 56-Cell White Divider Grid</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Blue Small-Parts Crate with Cell White Divider Grid</h3>
               <p class="card-desc">Compact shallow blue ribbed crate fitted with a straight-wall 56-cell white
                 interlocking divider matrix designed for high-count small-parts sorting and kitting.</p>
               <div class="product-actions">
@@ -856,9 +917,12 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Plastic Crate with Asymmetric White Partition &amp; Edge Lining</h3>
-              <p class="card-desc">Blue industrial plastic crate fitted with cushioned checkered side-wall edge lining, a
+              <p class="card-desc">Blue industrial plastic crate fitted with cushioned checkered side-wall edge lining,
+                a
                 white base pad, and an asymmetric multi-bay white divider layout for mixed-size part kitting.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=blue-plastic-crate-asymmetric-white-partition-edge-lining"
@@ -876,7 +940,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">All-Blue 55-Cell Small-Parts Divider Crate</h3>
               <p class="card-desc">Shallow all-blue industrial tray crate integrated with a uniform 55-cell blue
                 interlocking partition grid for high-count sorting of miniature hardware and terminals.</p>
@@ -892,18 +958,20 @@
           <article class="product-card" data-category="mhe">
             <div class="card-img-box">
               <img src="assets/images/products/yellow-manual-hydraulic-hand-pallet-truck.jpg"
-                alt="Yellow Manual Hydraulic Hand Pallet Truck" loading="lazy" />
+                alt="Manual Hydraulic Hand Pallet Truck" loading="lazy" />
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Yellow Manual Hydraulic Hand Pallet Truck</h3>
-              <p class="card-desc">High-visibility yellow manual hydraulic pallet jack with twin forks, hydraulic pump
-                unit, ergonomic black loop handle, and red steer and fork rollers.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Manual Hydraulic Hand Pallet Truck</h3>
+              <p class="card-desc">Manual hydraulic pallet jack with twin forks, hydraulic pump unit, ergonomic loop
+                handle, and smooth-rolling steer and fork rollers.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=yellow-manual-hydraulic-hand-pallet-truck"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Yellow%20Manual%20Hydraulic%20Hand%20Pallet%20Truck."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Manual%20Hydraulic%20Hand%20Pallet%20Truck."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -912,18 +980,20 @@
           <article class="product-card" data-category="mhe">
             <div class="card-img-box">
               <img src="assets/images/products/orange-manual-hydraulic-pallet-stacker.jpg"
-                alt="Orange Manual Hydraulic Pallet Stacker with Safety Mesh Guard" loading="lazy" />
+                alt="Manual Hydraulic Pallet Stacker with Safety Mesh Guard" loading="lazy" />
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Orange Manual Hydraulic Pallet Stacker with Safety Mesh Guard</h3>
-              <p class="card-desc">High-visibility orange manual hydraulic pallet stacker featuring twin lifting forks,
-                dual mast chains, an upper wire-mesh safety guard, and dual push handles.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Manual Hydraulic Pallet Stacker with Safety Mesh Guard</h3>
+              <p class="card-desc">Manual hydraulic pallet stacker featuring twin lifting forks, dual mast chains, an
+                upper wire-mesh safety guard, and dual push handles.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=orange-manual-hydraulic-pallet-stacker"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Orange%20Manual%20Hydraulic%20Pallet%20Stacker%20with%20Safety%20Mesh%20Guard."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Manual%20Hydraulic%20Pallet%20Stacker%20with%20Safety%20Mesh%20Guard."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -932,18 +1002,20 @@
           <article class="product-card" data-category="mhe">
             <div class="card-img-box">
               <img src="assets/images/products/blue-yellow-manual-hydraulic-stacker-series.png"
-                alt="Blue and Yellow Manual Hydraulic Stacker Series" loading="lazy" />
+                alt="Fork-Over Manual Hydraulic Stacker Series" loading="lazy" />
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Blue &amp; Yellow Manual Hydraulic Stacker Series</h3>
-              <p class="card-desc">Compact fork-over manual hydraulic pallet stackers in blue and yellow mast finishes
-                with dual push handles, hand-and-foot lift controls, and mast mesh guards.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Fork-Over Manual Hydraulic Stacker Series</h3>
+              <p class="card-desc">Compact fork-over manual hydraulic pallet stackers with dual push handles,
+                hand-and-foot lift controls, and protective mast mesh guards.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=blue-yellow-manual-hydraulic-stacker-series"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Blue%20%26%20Yellow%20Manual%20Hydraulic%20Stacker%20Series."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Fork-Over%20Manual%20Hydraulic%20Stacker%20Series."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -952,18 +1024,20 @@
           <article class="product-card" data-category="storage-racking">
             <div class="card-img-box">
               <img src="assets/images/products/galvanized-orange-selective-pallet-racking-system.jpg"
-                alt="Galvanized and Orange Selective Pallet Racking System with Aisle Guards" loading="lazy" />
+                alt="Selective Pallet Racking System with Aisle Guards" loading="lazy" />
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Galvanized &amp; Orange Selective Pallet Racking System with Aisle Guards</h3>
-              <p class="card-desc">Multi-aisle selective pallet racking featuring silver-braced upright frames,
-                high-visibility orange load beams, and end-of-aisle guard barriers with yellow corner protectors.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Selective Pallet Racking System with Aisle Guards</h3>
+              <p class="card-desc">Multi-aisle selective pallet racking featuring braced upright frames, heavy-duty
+                horizontal load beams, and end-of-aisle guard barriers with corner protectors.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=galvanized-orange-selective-pallet-racking-system"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Galvanized%20%26%20Orange%20Selective%20Pallet%20Racking%20System%20with%20Aisle%20Guards."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Selective%20Pallet%20Racking%20System%20with%20Aisle%20Guards."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -972,18 +1046,20 @@
           <article class="product-card" data-category="storage-racking">
             <div class="card-img-box">
               <img src="assets/images/products/blue-orange-drive-in-pallet-racking-system.jpg"
-                alt="Blue and Orange Drive-In High-Density Pallet Racking System" loading="lazy" />
+                alt="Drive-In High-Density Pallet Racking System" loading="lazy" />
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Blue &amp; Orange Drive-In High-Density Pallet Racking System</h3>
-              <p class="card-desc">Deep-lane drive-in pallet racking system built with dark blue braced upright frames,
-                orange internal pallet support rails, overhead tie braces, and end-of-aisle guards.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Drive-In High-Density Pallet Racking System</h3>
+              <p class="card-desc">Deep-lane drive-in pallet racking system built with braced upright frames, internal
+                pallet support rails, overhead tie braces, and end-of-aisle guards.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=blue-orange-drive-in-pallet-racking-system"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Blue%20%26%20Orange%20Drive-In%20High-Density%20Pallet%20Racking%20System."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Drive-In%20High-Density%20Pallet%20Racking%20System."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -996,7 +1072,9 @@
               <span class="product-tag">Office &amp; Facility</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Modular Partitioned Office Workstation &amp; Cubicle System</h3>
               <p class="card-desc">Modular corporate and warehouse administration workstation system featuring
                 wood-finish desks, grey privacy partition panels, and lockable drawer pedestals.</p>
@@ -1016,7 +1094,9 @@
               <span class="product-tag">Office &amp; Facility</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">High-Privacy Beige Modular Office Cubicle Partition Walls</h3>
               <p class="card-desc">Full-height beige modular office cubicle partition wall system featuring dark
                 baseboard trim, vertical panel connectors, and structured corridor layouts.</p>
@@ -1036,7 +1116,9 @@
               <span class="product-tag">Office &amp; Facility</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">White &amp; Green Modular Office Workstation Desking Layout</h3>
               <p class="card-desc">Contemporary two-tone white and green modular office desking and cubicle layout
                 featuring off-white tabletops, green side privacy dividers, and wood-grain pedestals.</p>
@@ -1056,7 +1138,9 @@
               <span class="product-tag">Office &amp; Facility</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Custom Office Space Planning &amp; Dual-Zone Layout Solution</h3>
               <p class="card-desc">Tailored office space planning and dual-zone furniture layout pairing a partitioned
                 executive cabin with a collaborative team workstation bay and storage cabinets.</p>
@@ -1076,7 +1160,9 @@
               <span class="product-tag">Office &amp; Facility</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Open-Plan Linear Collaborative Bench Workstation</h3>
               <p class="card-desc">Contemporary open-plan linear bench workstation featuring spacious white tabletops,
                 metallic loop-frame legs, a central wood-toned spine, and minimalist seating.</p>
@@ -1096,7 +1182,9 @@
               <span class="product-tag">Material Handling</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Mobile Inclined 42-Tube Component Carrier Trolley</h3>
               <p class="card-desc">Mobile industrial carrier trolley with a light-teal slatted frame on caster wheels
                 holding 42 inclined grey tubular sleeves for shafts, rods, and cylindrical parts.</p>
@@ -1112,18 +1200,20 @@
           <article class="product-card" data-category="storage-racking">
             <div class="card-img-box">
               <img src="assets/images/products/blue-upright-orange-beam-selective-pallet-racking.jpg"
-                alt="Blue Upright and Orange Beam Selective Pallet Racking System" loading="lazy" />
+                alt="Cleanroom Selective Pallet Racking System" loading="lazy" />
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Blue Upright &amp; Orange Beam Selective Pallet Racking System</h3>
-              <p class="card-desc">Selective industrial pallet racking featuring slotted blue upright frames, orange
-                horizontal load beams, and clean floor-anchored bays for palletized goods.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Cleanroom Selective Pallet Racking System</h3>
+              <p class="card-desc">Selective industrial pallet racking featuring slotted upright frames, horizontal load
+                beams, and clean floor-anchored bays for palletized goods.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=blue-upright-orange-beam-selective-pallet-racking"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Blue%20Upright%20%26%20Orange%20Beam%20Selective%20Pallet%20Racking%20System."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Cleanroom%20Selective%20Pallet%20Racking%20System."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -1132,18 +1222,20 @@
           <article class="product-card" data-category="storage-racking">
             <div class="card-img-box">
               <img src="assets/images/products/four-tier-blue-orange-longspan-shelving-rack.jpg"
-                alt="4-Tier Blue and Orange Longspan Shelving Rack with Decking" loading="lazy" />
+                alt="4-Tier Longspan Industrial Shelving Rack with Decking" loading="lazy" />
               <span class="product-tag">Racking &amp; Storage</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">4-Tier Blue &amp; Orange Longspan Shelving Rack with Decking</h3>
-              <p class="card-desc">Free-standing four-tier industrial longspan shelving unit featuring blue braced
-                slotted uprights, orange ribbed beams, and solid ribbed shelf decking panels.</p>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">4-Tier Longspan Industrial Shelving Rack with Decking</h3>
+              <p class="card-desc">Free-standing four-tier industrial longspan shelving unit featuring braced slotted
+                uprights, ribbed horizontal beams, and solid ribbed shelf decking panels.</p>
               <div class="product-actions">
                 <a href="product-details.html?id=four-tier-blue-orange-longspan-shelving-rack"
                   class="btn btn-outline-navy btn-sm">View Details</a>
-                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%204-Tier%20Blue%20%26%20Orange%20Longspan%20Shelving%20Rack%20with%20Decking."
+                <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%204-Tier%20Longspan%20Industrial%20Shelving%20Rack%20with%20Decking."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
               </div>
             </div>
@@ -1156,7 +1248,9 @@
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
               <h3 class="card-title">Blue Stacking Crate with 24-Cell White Partition Grid</h3>
               <p class="card-desc">Blue industrial stacking crate featuring built-in end hand-grip slots and a
                 24-cell white interlocking partition grid for medium-sized part separation.</p>
@@ -1172,12 +1266,14 @@
           <article class="product-card" data-category="crates-bins">
             <div class="card-img-box">
               <img src="assets/images/products/all-blue-45-cell-interlocking-partitioned-box.jpg"
-                alt="All-Blue 45-Cell Interlocking Partitioned Divider Box" loading="lazy" />
+                alt="All-Blue Cell Interlocking Partitioned Divider Box" loading="lazy" />
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">All-Blue 45-Cell Interlocking Partitioned Divider Box</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">All-Blue Cell Interlocking Partitioned Divider Box</h3>
               <p class="card-desc">Low-profile all-blue partitioned divider box assembled with perimeter interlocking
                 slot tabs, forming a straight-walled 45-cell grid for compact component sorting.</p>
               <div class="product-actions">
@@ -1192,12 +1288,14 @@
           <article class="product-card" data-category="crates-bins">
             <div class="card-img-box">
               <img src="assets/images/products/deep-blue-36-slot-interlocking-dunnage-box.png"
-                alt="Deep Blue 36-Slot Interlocking Partitioned Dunnage Box" loading="lazy" />
+                alt="Deep Blue Slot Interlocking Partitioned Dunnage Box" loading="lazy" />
               <span class="product-tag">Crates &amp; Bins</span>
             </div>
             <div class="card-body">
-              <span class="sample-note" style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original Product</span>
-              <h3 class="card-title">Deep Blue 36-Slot Interlocking Partitioned Dunnage Box</h3>
+              <span class="sample-note"
+                style="background-color: var(--gold-100); color: var(--navy-800); font-weight: 600;">Kamdhenu Original
+                Product</span>
+              <h3 class="card-title">Deep Blue Slot Interlocking Partitioned Dunnage Box</h3>
               <p class="card-desc">Deep rectangular all-blue partitioned dunnage box featuring riveted perimeter divider
                 tabs, 36 narrow vertical slots, and notched cross-wall cutouts.</p>
               <div class="product-actions">
@@ -1205,44 +1303,6 @@
                   class="btn btn-outline-navy btn-sm">View Details</a>
                 <a href="https://wa.me/919651982823?text=Hello%20Kamdhenu%20Internationals%2C%20I%20would%20like%20to%20enquire%20about%20Deep%20Blue%2036-Slot%20Interlocking%20Partitioned%20Dunnage%20Box."
                   target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Enquire Now</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-category="pallets">
-            <div class="card-img-box">
-              <img src="assets/images/plastic-pallet.webp" alt="Heavy-Duty Rackable Plastic Pallet" loading="lazy" />
-              <span class="product-tag">Plastic Pallets</span>
-            </div>
-            <div class="card-body">
-              <span class="sample-note">Sample Catalog Profile</span>
-              <h3 class="card-title">Heavy-Duty Rackable Plastic Pallet</h3>
-              <p class="card-desc">Reinforced industrial plastic pallet designed for selective racking, conveyor lines,
-                and multi-shift warehouse handling.</p>
-              <div class="product-actions">
-                <a href="product-details.html?id=hdpe-rackable-pallet" class="btn btn-outline-navy btn-sm">View
-                  Details</a>
-                <a href="#contact" class="btn btn-gold btn-sm"
-                  data-enquire-product="Heavy-Duty Rackable Plastic Pallet">Enquire Now</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-category="crates-bins">
-            <div class="card-img-box">
-              <img src="assets/images/plastic-crates.webp" alt="Stackable Industrial Plastic Crates" loading="lazy" />
-              <span class="product-tag">Crates &amp; Bins</span>
-            </div>
-            <div class="card-body">
-              <span class="sample-note">Sample Catalog Profile</span>
-              <h3 class="card-title">Stackable Industrial Plastic Crates</h3>
-              <p class="card-desc">Modular returnable crates engineered for secure vertical stacking, line-side part
-                feeding, and organized transit.</p>
-              <div class="product-actions">
-                <a href="product-details.html?id=stackable-industrial-crates" class="btn btn-outline-navy btn-sm">View
-                  Details</a>
-                <a href="#contact" class="btn btn-gold btn-sm"
-                  data-enquire-product="Stackable Industrial Plastic Crates">Enquire Now</a>
               </div>
             </div>
           </article>
@@ -1263,26 +1323,6 @@
                   Details</a>
                 <a href="#contact" class="btn btn-gold btn-sm"
                   data-enquire-product="Heavy-Duty Selective Pallet Racking">Enquire Now</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-category="electric-trucks">
-            <div class="card-img-box">
-              <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=900&q=80"
-                alt="Electric Pallet Truck" loading="lazy" />
-              <span class="product-tag">Electric Trucks</span>
-            </div>
-            <div class="card-body">
-              <span class="sample-note">Sample Catalog Profile</span>
-              <h3 class="card-title">Electric Pallet Truck (Battery Operated)</h3>
-              <p class="card-desc">Battery-powered pallet mover tailored for effortless dock loading, staging, and
-                long-aisle distribution transport.</p>
-              <div class="product-actions">
-                <a href="product-details.html?id=electric-pallet-truck" class="btn btn-outline-navy btn-sm">View
-                  Details</a>
-                <a href="#contact" class="btn btn-gold btn-sm"
-                  data-enquire-product="Electric Pallet Truck (Battery Operated)">Enquire Now</a>
               </div>
             </div>
           </article>
@@ -1603,8 +1643,9 @@
               <span class="sample-badge">Sample Showcase</span>
             </div>
             <div class="card-body">
-              <h3 class="card-title">Electric Pallet Truck &amp; Dock Efficiency Layout</h3>
-              <p class="card-desc">Sample dispatch-bay configuration pairing electric pallet trucks, dock bumpers, and
+              <h3 class="card-title">Hydraulic Pallet Truck &amp; Dock Efficiency Layout</h3>
+              <p class="card-desc">Sample dispatch-bay configuration pairing manual hydraulic pallet trucks, dock
+                bumpers, and
                 nestable pallets to accelerate vehicle turnaround.</p>
               <a href="solutions.html#fleet-movement" class="card-link">Explore Fleet Solutions <svg viewBox="0 0 24 24"
                   fill="none" stroke="currentColor" stroke-width="2">
@@ -1670,10 +1711,11 @@
             </div>
             <div class="card-body">
               <span class="blog-meta">September 12, 2026 &bull; Intralogistics</span>
-              <h3 class="card-title">Transitioning from Manual Jacks to Electric Pallet Trucks</h3>
-              <p class="card-desc">When travel distances, ramp grades, and shift frequency justify adopting
-                battery-operated pallet handling equipment.</p>
-              <a href="resources.html#article-electric-trucks" class="card-link">Read More <svg viewBox="0 0 24 24"
+              <h3 class="card-title">Choosing Between Manual Pallet Trucks and Stackers</h3>
+              <p class="card-desc">How aisle widths, lift heights, and daily load frequencies guide the selection
+                between
+                hydraulic hand pallet trucks and manual stackers.</p>
+              <a href="resources.html#article-pallet-handling" class="card-link">Read More <svg viewBox="0 0 24 24"
                   fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" />
@@ -1795,7 +1837,6 @@
                     <option value="Forklift Equipment">Forklift Equipment</option>
                     <option value="Warehouse Storage Systems">Warehouse Storage Systems</option>
                     <option value="Industrial Racking Systems">Industrial Racking Systems</option>
-                    <option value="Electric Pallet Trucks">Electric Pallet Trucks</option>
                     <option value="Warehouse Accessories">Warehouse Accessories</option>
                     <option value="Complete Warehouse Solution">Complete Warehouse Solution</option>
                   </select>
@@ -1867,7 +1908,6 @@
             <li><a href="products.html?category=forklifts">Forklift Equipment</a></li>
             <li><a href="products.html?category=storage-racking">Warehouse Storage Systems</a></li>
             <li><a href="products.html?category=storage-racking">Industrial Racking Systems</a></li>
-            <li><a href="products.html?category=electric-trucks">Electric Pallet Trucks</a></li>
             <li><a href="products.html?category=accessories">Warehouse Accessories</a></li>
           </ul>
         </div>
